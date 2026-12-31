@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Saints Print Studio</title>
+<meta name="claude:search" content="Custom Mylar bag printing site for Saints Print Studio. Customers pick a bag, choose premade art or upload their own, design the front and back on a live bag preview, and send an order request for a quote. Dark purple with a neon green and magenta graffiti logo.">
+<meta name="description" content="Design custom printed Mylar bags. Pick premade Saints art or upload your own, see it on the bag, and send your order for a quote.">
+<meta name="theme-color" content="#0b0713">
+<link rel="icon" href="icon-180.png" type="image/png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta property="og:title" content="Saints Print Studio">
+<meta property="og:description" content="Custom Mylar bags and 3D prints. See yours in 3D before you order.">
+<meta property="og:image" content="https://saintsprintstudio.com/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Bangers&family=Bebas+Neue&family=Black+Ops+One&family=Bungee&family=Lobster&family=Monoton&family=Permanent+Marker&family=Pirata+One&family=Rajdhani:wght@500;600;700&family=Righteous&family=Rubik+Wet+Paint&family=Russo+One&family=Staatliches&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css?v=1230c">
+<link rel="preload" as="image" type="image/webp" href="models/posters/slushie.webp?v=1230c"><link rel="preload" as="image" type="image/webp" href="models/posters/custom.webp?v=1230c">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="i-back" viewBox="0 0 24 24"><path d="M20 12H5m6-7-7 7 7 7"/></symbol>
+  <symbol id="i-img" viewBox="0 0 24 24"><path d="M3 5h18v14H3zM3 16l5-5 4 4 3-3 6 5"/><circle cx="15.5" cy="9" r="1.4"/></symbol>
+  <symbol id="i-lib" viewBox="0 0 24 24"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.700 5.700 6.300.8-4.600 4.300 1.200 6.200-5.600-3-5.600 3 1.200-6.200L3 9.500l6.300-.8z"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H11l-5 4v-4H4z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 6h18v12H3zM3 7l9 7 9-7"/></symbol>
+  <symbol id="i-text" viewBox="0 0 24 24"><path d="M5 7V4h14v3M12 4v16M9 20h6"/></symbol>
+  <symbol id="i-qr" viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h2v2h-2zM18 18h2v2h-2zM18 14h2M14 20h2"/></symbol>
+  <symbol id="i-panel" viewBox="0 0 24 24"><path d="M5 3h14v18H5zM8 7h8M8 11h8M8 15h5"/></symbol>
+  <symbol id="i-del" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5m-6 6 6-6 6 6"/></symbol>
+  <symbol id="i-undo" viewBox="0 0 24 24"><path d="M9 6 4 11l5 5M4 11h10a6 6 0 0 1 0 12h-2" transform="translate(0 -3)"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><path d="M8 8h12v12H8zM4 16V4h12"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path d="m3 11 18-8-7 18-3-7z"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.6"/><path d="M16.6 7.4h.01"/></symbol>
+  <symbol id="i-clip" viewBox="0 0 24 24"><path d="m20 11-8.5 8.5a5 5 0 0 1-7-7L13 4a3.4 3.4 0 0 1 5 5l-8.500 8.500a1.700 1.700 0 0 1-2.500-2.500L14.500 7.500"/></symbol>
+</defs></svg>
+
+<!-- HOME -->
+<main id="v-home">
+  <section class="hero">
+    <div class="wall" id="wall" aria-hidden="true"></div>
+    <div class="heroIn">
+      <h1><img class="logo" src="logo.webp" width="1100" height="745" alt="Saints Print Studio"></h1>
+      <p class="lede">Custom Mylar bags and 3D prints. See yours in 3D before you order.</p>
+      <a class="btn cho" href="#contact"><b>Get in touch</b><small>Text or email us</small></a>
+      <a class="btn cho big" href="#mylar"><b>Start your order</b><small>Mylar bags</small></a>
+      <a class="btn cho big" href="#print"><b>Start your order</b><small>3D prints</small></a>
+      <div class="show" id="show" role="region" aria-roledescription="carousel" aria-label="Our work: photos of finished prints">
+        <h2 class="showH" id="h-work">Our work</h2>
+        <div class="showTrack" id="showTrack" tabindex="0" aria-live="off"></div>
+        <div class="showBar"><button class="ico" id="showL" aria-label="Previous photo"><svg class="i"><use href="#i-back"/></svg></button><p id="showAt" aria-live="polite"></p><button class="ico flip" id="showR" aria-label="Next photo"><svg class="i"><use href="#i-back"/></svg></button></div>
+        <div class="showDots" id="showDots" aria-hidden="true"><i></i></div>
+      </div>
+    </div>
+  </section>
+  <section class="how" aria-labelledby="h-how">
+    <div class="wrap">
+      <h2 id="h-how">How it works</h2>
+      <ol>
+        <li><b>Design it.</b> Upload your own artwork, choose from our premade library or customize your 3D print.</li>
+        <li><b>Send it.</b> We review your design and send you a quote. No payment required upfront.</li>
+        <li><b>Approve it.</b> Review your digital proof. Once you approve, we print.</li>
+      </ol>
+      <div class="strip" id="strip"></div>
+      <a class="btn line fit" href="#library">See the whole library</a>
+    </div>
+  </section>
+</main>
+
+<!-- CONTACT -->
+<main id="v-contact" hidden>
+  <div class="wrap page narrow">
+    <header class="bar"><a class="back" href="#home"><svg class="i"><use href="#i-back"/></svg>Home</a><a href="#home" aria-label="Saints Print Studio home"><img class="logo sm" src="logo-sm.webp" width="420" height="285" alt=""></a></header>
+    <h1 class="title" id="conT">Get in touch</h1><p class="sub" id="conP"></p><div class="ways" id="ways"></div>
+  </div>
+</main>
+
+<!-- LIBRARY -->
+<main id="v-library" hidden>
+  <div class="wrap page">
+    <header class="bar"><a class="back" href="#home"><svg class="i"><use href="#i-back"/></svg>Home</a><a href="#home" aria-label="Saints Print Studio home"><img class="logo sm" src="logo-sm.webp" width="420" height="285" alt=""></a></header>
+    <h1 class="title">Art library</h1>
+        <label class="srch"><span class="vh">Search art</span><input id="libQ" type="search" placeholder="Search by name" autocomplete="off"></label>
+    <div class="chips" id="libCats" role="group" aria-label="Category"></div>
+    <div class="grid" id="libGrid"></div>
+    <p class="empty" id="libEmpty" hidden>Nothing by that name. Clear the search, or upload your own art when you design a bag.</p>
+  </div>
+</main>
+
+<!-- ORDER -->
+<main id="v-order" hidden>
+  <div class="wrap page narrow">
+    <header class="bar"><button class="back" id="oBack"><svg class="i"><use href="#i-back"/></svg><span>Home</span></button><a href="#home" aria-label="Saints Print Studio home"><img class="logo sm" src="logo-sm.webp" width="420" height="285" alt=""></a></header>
+    <div class="prog"><p id="stepName" aria-live="polite"></p><div><i id="stepBar"></i></div></div>
+
+    <section id="sBag" hidden><h1 class="title">Which bag?</h1><div class="bags" id="bagList" role="radiogroup" aria-label="Bag type"></div></section>
+
+    <section id="sModel" hidden>
+      <div id="kind"><h1 class="title">What are we printing?</h1><div class="kinds">
+        <button data-k="premade"><canvas id="kPre" width="300" height="300" style="background:url(models/posters/slushie.webp?v=1230c) center/contain no-repeat"></canvas><span><b>Premade 3D</b><small>Pick from our library, then color each part.</small></span></button>
+        <button data-k="custom"><canvas id="kCus" width="300" height="300" style="background:url(models/posters/puffer-jacket.webp?v=1230c) center/contain no-repeat"></canvas><span><b>Custom 3D</b><small>Your own idea or file. Text or email us to get started.</small></span></button></div></div>
+      <div id="mLib"><h1 class="title">Pick your 3D print</h1><div class="stage"><div class="v3" id="v3m"></div><p class="mName" id="mName" aria-live="polite"></p></div><div class="chips" id="mCats" role="group" aria-label="Category"></div><div class="grid m" id="mGrid"></div></div>
+    </section>
+
+    <section id="sQty" hidden><h1 class="title" id="qT"></h1>
+      <p class="sub" id="minNote"></p>
+      <div class="qtys" id="qtyList"></div>
+      <label class="lab" for="qty">Custom amount</label>
+      <div class="step"><button id="qMinus" aria-label="Fewer">−</button><input id="qty" inputmode="numeric" autocomplete="off"><button id="qPlus" aria-label="More">+</button></div>
+      <p class="err" id="qErr" role="alert"></p>
+    </section>
+
+    <section id="sDesign" hidden><h1 class="title">How many different designs?</h1>
+      <div class="count" id="dCount" role="group" aria-label="Number of designs"></div>
+      <div class="chips" id="dTabs" role="group" aria-label="Designs"></div>
+      <div class="stage">
+        <div class="seg" id="sides" role="group" aria-label="Side"><button data-side="front">Front</button><button data-side="back">Back</button></div>
+        <button class="ico undo" id="undo" aria-label="Undo" disabled><svg class="i"><use href="#i-undo"/></svg></button>
+        <div class="v3" id="v3b"></div>
+        <div class="cv" id="flat"><canvas id="cv" tabindex="0" aria-label="Bag art. Drag to move the selected item, pinch to resize."></canvas></div>
+        <div class="seg mode" id="mode" role="group" aria-label="View"><button data-m="3d">3D view</button><button data-m="edit">Move &amp; edit</button></div>
+      </div>
+      <div class="two" id="mainArt"><button class="btn line" data-t="lib"><svg class="i"><use href="#i-lib"/></svg>Premade library</button><button class="btn line" data-t="up"><svg class="i"><use href="#i-img"/></svg>Upload my design</button></div>
+      <div class="tools" id="tools">
+        <button data-t="logo"><svg class="i"><use href="#i-star"/></svg>Add logo</button>
+        <button data-t="text"><svg class="i"><use href="#i-text"/></svg>Text</button>
+        <button data-t="qr"><svg class="i"><use href="#i-qr"/></svg>QR code</button>
+        <button data-t="panel"><svg class="i"><use href="#i-panel"/></svg>Strain label</button>
+      </div>
+      <input id="file" type="file" accept="image/png,image/jpeg,image/webp,image/svg+xml" hidden>
+      <label class="ok" id="laterL"><input type="checkbox" id="dLater"><span id="laterT">I'll send this art later</span></label>
+      <p class="err" id="edErr" role="alert"></p>
+      <div class="insp" id="insp" hidden></div>
+      <div class="row2">
+        <div><p class="lab">Bag color</p><div class="seg wide" id="colors" role="group" aria-label="Bag color"><button data-c="white">White</button><button data-c="black">Black</button></div></div>
+        <div id="dqWrap"><label class="lab" for="dqty">Bags with this design</label><input id="dqty" inputmode="numeric" autocomplete="off"></div>
+      </div>
+      <p class="lab">Other files <span>optional</span></p>
+      <button class="drop" id="srcBtn"><svg class="i"><use href="#i-clip"/></svg>Add print files<small>PDF, AI, PSD, SVG, ZIP, PNG or JPG, up to 25 MB each</small></button>
+      <input id="src" type="file" multiple accept=".png,.jpg,.jpeg,.webp,.pdf,.ai,.psd,.svg,.zip,.eps,.tif,.tiff" hidden>
+      <ul class="files" id="srcList"></ul>
+    </section>
+
+    <section id="sColor" hidden><h1 class="title">How many color versions?</h1>
+      <div class="count" id="cCount" role="group" aria-label="Number of colors"></div>
+      <div class="chips" id="cTabs" role="group" aria-label="Color versions"></div>
+      <div class="stage"><div class="v3" id="v3c"></div><p class="tip" id="secTip">Tap a part to color it. Drag to turn.</p></div>
+      <div class="chips seg" id="cMode" role="group" aria-label="What to change" hidden><button data-cm="colors" aria-pressed="true">Colors</button><button data-cm="art" aria-pressed="false">Artwork</button></div>
+      <div id="artBox" hidden>
+        <div class="two"><button class="btn line" id="artUp"><svg class="i"><use href="#i-up"/></svg>Upload artwork</button><button class="btn line" id="artLib"><svg class="i"><use href="#i-lib"/></svg>Choose from library</button></div>
+        <input id="artFile" type="file" accept="image/png,image/jpeg,image/webp" hidden>
+        <div class="chips artRow"><button id="artUndo">Undo</button><button id="artRedo">Redo</button></div>
+        <p class="err" id="artErr" role="alert"></p>
+        <label class="chk" id="artAllBox" hidden><input type="checkbox" id="artAll"> Same artwork on every color version</label>
+        <div class="insp" id="artEdit" hidden>
+          <div class="hd"><b id="artName"></b></div>
+          <div class="chips seg" id="artFit" role="group" aria-label="Fit or fill"><button data-fit="contain">Fit</button><button data-fit="cover">Fill</button></div>
+          <label class="sl">Left/right<input type="range" id="artX" min="0" max="1" step="0.005"></label>
+          <label class="sl">Up/down<input type="range" id="artY" min="0" max="1" step="0.005"></label>
+          <label class="sl">Size<input type="range" id="artS" min="0.2" max="3" step="0.01"></label>
+          <label class="sl">Rotate<input type="range" id="artR" min="-180" max="180" step="1"></label>
+          <div class="chips artRow"><button id="artCenter">Center</button><button id="artReset">Reset</button><button id="artSpin">Spin 360°</button><button id="artDel">Remove</button></div>
+        </div>
+        <div id="addBox"><p class="lab">Add to this print</p>
+          <div class="chips artRow" id="addRow"><button data-add="logo"><svg class="i"><use href="#i-star"/></svg>Logo</button><button data-add="qr"><svg class="i"><use href="#i-qr"/></svg>QR code</button><button data-add="panel"><svg class="i"><use href="#i-panel"/></svg>Strain label</button><button data-add="text"><svg class="i"><use href="#i-text"/></svg>Text</button></div>
+          <input id="addFile" type="file" accept="image/png,image/jpeg,image/webp,image/svg+xml" hidden>
+          <div class="chips" id="addTabs" role="group" aria-label="Added items" hidden></div>
+          <div class="insp" id="addEdit" hidden></div>
+        </div>
+        <figure class="artCrop"><canvas id="artCropCv" width="600" height="300" aria-label="Print area preview"></canvas><figcaption id="artCropT"></figcaption></figure>
+      </div>
+      <div class="chips sl" id="sSecs" role="group" aria-label="Parts"></div>
+      <div class="pal" id="cPal" role="group" aria-label="Color library"></div>
+      <div class="insp" id="cusBox" hidden><label class="lab" for="cusT">Tell us the color you want</label><input id="cusT" maxlength="80" placeholder="Pantone, hex code or a description"><p>We'll contact you to match it. The preview stays gray for now.</p></div>
+      <div id="cqWrap"><label class="lab" for="cqty">Pieces in this version</label><input id="cqty" inputmode="numeric" autocomplete="off"></div>
+      <p class="err" id="cErr" role="alert"></p>
+    </section>
+
+    <section id="sForm" hidden><h1 class="title">Where do we send your quote?</h1>
+      <form id="form" novalidate>
+        <div class="f"><label for="cName">Name <span>required</span></label><input id="cName" autocomplete="name" required aria-required="true"></div>
+        <div class="f"><label for="cPhone">Phone <span>required</span></label><input id="cPhone" type="tel" autocomplete="tel" required aria-required="true"></div>
+        <div class="f"><label for="cEmail">Email <span>optional</span></label><input id="cEmail" type="email" autocomplete="email"></div>
+        <div class="f"><label for="cBrand">Brand name <span>required</span></label><input id="cBrand" autocomplete="organization" required aria-required="true"></div>
+        <div class="f"><label for="cIg">Instagram <span>optional</span></label><input id="cIg" autocapitalize="none" autocomplete="off" placeholder="@yourbrand"></div>
+        <div class="f"><label for="cDue">Need it by <span>optional</span></label><input id="cDue" type="date"></div>
+        <div class="f full"><p class="lab" id="reachL">Best way to reach you</p><div class="seg wide" id="reach" role="group" aria-labelledby="reachL"><button type="button" data-r="Text">Text</button><button type="button" data-r="Call">Call</button><button type="button" data-r="Email">Email</button><button type="button" data-r="Instagram">Instagram</button></div></div>
+        <div class="f full"><label for="cNotes">Notes <span>optional</span></label><textarea id="cNotes" rows="3" placeholder="Finish, special instructions, anything we should know"></textarea></div>
+        <label class="hp" aria-hidden="true">Website<input id="cWeb" tabindex="-1" autocomplete="off"></label>
+      </form>
+      <h2 class="sumT">Your quote request</h2>
+      <p class="sub" id="basketNote"></p><p class="sub" id="draftNote" role="status"></p>
+      <div id="basket"></div>
+      <details class="pcard" id="curCard" open><summary id="curHead">Your product</summary><div class="sum" id="sum"></div><div class="rv" id="curRv"></div></details>
+      <h3 class="addT">Add another product to this quote</h3>
+      <p class="sub">Each product keeps its own artwork, quantity, colors and files. You get one quote for everything.</p>
+      <div class="two" id="addProduct"><button type="button" class="btn line" data-product="mylar">+ Mylar bags</button><button type="button" class="btn line" data-product="print">+ 3D print</button></div>
+      <p class="err" id="fErr" role="alert"></p>
+    </section>
+
+    <section id="sDone" hidden class="done"><div id="doneBody"></div></section>
+
+    <div class="foot" id="oFoot"><button class="btn big" id="next">Continue</button><p id="footNote"></p></div>
+  </div>
+</main>
+
+<footer class="end"><div class="wrap"><a class="btn line fit" href="#contact">Get in touch</a><p>Packaging and printing only. We don't sell cannabis. 21+. Buyers are responsible for the labeling rules in their state.</p></div></footer>
+
+<!-- art picker -->
+<dialog id="showBig" aria-label="Photo"><img id="showImg" alt=""><button class="btn text" id="showX">Close</button></dialog>
+<dialog id="pick" aria-labelledby="pickT"><div class="pickH"><h2 id="pickT">Pick your art</h2><button id="pickX" class="btn text">Close</button></div>
+  <div class="chips" id="pickCats" role="group" aria-label="Category"></div><div class="grid" id="pickGrid"></div></dialog>
+
+<script src="config.js?v=1230c"></script>
+<script src="gallery31.js?v=1228b"></script>
+<script src="premades.js?v=1228"></script>
+<script src="qrcode.js?v=1228"></script>
+<script src="site.js?v=1230c"></script>
+<script type="module" src="3d/art3d.mjs?v=1230c"></script>
+</body>
+</html>
